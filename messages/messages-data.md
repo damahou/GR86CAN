@@ -3,7 +3,7 @@
 This report is based on the info in [timurrrr/ft86](https://github.com/timurrrr/ft86), and my
 own research.
 ## ID 0x040
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 100 Hz
 - Activity: `IGN`, `ENG`
@@ -27,7 +27,7 @@ own research.
 
 ## ID 0x041
 
-- Buses: `B`, `EC`
+- Buses: `B`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 100 Hz
 - Activity: `IGN`, `ENG`
@@ -51,7 +51,7 @@ own research.
 
 ## ID 0x118
 
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -60,7 +60,7 @@ own research.
 
 ## ID 0x138
 
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -74,7 +74,7 @@ own research.
 
 ## ID 0x139
 
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -90,7 +90,7 @@ own research.
 
 ## ID 0x13A
 
-- Buses: `EC`
+- Buses: `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -107,7 +107,7 @@ own research.
 
 ## ID 0x13B
 
-- Buses: `B`, `EC`
+- Buses: `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -121,7 +121,7 @@ own research.
 
 ## ID 0x13C
 
-- Buses: `B`, `EC`
+- Buses: `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
@@ -130,7 +130,7 @@ own research.
 
 ## ID 0x143
 
-- Buses: B
+- Buses: `B`, `C`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: SBY, ACC, `IGN`, `ENG`
@@ -143,22 +143,16 @@ own research.
 
 ## ID 0x146
 
-- Buses: `B`, `EC`
+- Buses: `B`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 50 Hz
 - Activity: `IGN`, `ENG`
 - Invariance:\
   `xxxxxxxx 000xxxxx xxxxxxxx 0100xxxx 00xxxxxx 000000xx 00000000 00000000  `
 
-## ID 0x228
-
-| Name | Equation | Notes |
-| --- | --- | --- |
-| **[PT]** Reverse gear | `d.bint(23,1)` | 1 when transmission is in reverse. |
-
 ## ID 0x241
 
-- Buses: `B`, `EC`
+- Buses: `B`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 20 Hz
 - Activity: `IGN`, `ENG`
@@ -172,7 +166,7 @@ own research.
 
 ## ID 0x2D2
 
-- Buses: B
+- Buses: `B`, `PU1`
 - Length: 8 Bytes
 - Frequency: 33.3 Hz
 - Activity: `IGN`, `ENG`
@@ -181,7 +175,7 @@ own research.
 
 ## ID 0x345
 
-- Buses: `B`, `EC`
+- Buses: `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 10 Hz
 - Activity: `IGN`, `ENG`
@@ -195,7 +189,7 @@ own research.
 
 ## ID 0x390
 
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `C`, `EC`, `PU1`
 - Length: 8 Bytes
 - Frequency: 10 Hz
 - Activity: SBY, ACC, `IGN`, `ENG`
@@ -208,7 +202,8 @@ own research.
 
 ## ID 0x393
 
-- Buses: `B`, `EC`
+- Buses: `AS`, `B`, `EC`, `PU1`
+
 - Length: 8 Bytes
 - Frequency: 10 Hz
 - Activity: SBY, ACC, `IGN`, `ENG`
